@@ -2335,6 +2335,7 @@ ldd2bloodhound -h ;
 ldeep -h ;
 ld-shatner ;
 ldsview -h ;
+leaker -h ;
 leaklooker -h ;
 legion -h ;
 len-rbkb -h ;
