@@ -372,6 +372,7 @@ bcmserver -h ;
 bdf-proxy ;
 bdfproxy -h ;
 bdlogparser ;
+beanshooter -h ;
 bed -h ;
 beebug -h ;
 beef -h ;
