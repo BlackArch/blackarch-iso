@@ -446,6 +446,7 @@ bloodhound-python -h ;
 bloodyad -h ;
 bluebox ;
 bluebox-ng -h ;
+blueboy -h ;
 bluebugger -h ;
 bluediving-bdaddr ;
 blue-hydra -h ;
