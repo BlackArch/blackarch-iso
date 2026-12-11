@@ -1838,6 +1838,7 @@ hollows-hunter cd /usr/share/windows/hollows-hunter ; ls ;
 homepwn -h ;
 honeycreds -h ;
 honeydctl -h ;
+honeydet -h ;
 honeyd -h ;
 honeydstats -h ;
 honeypy -h ;
