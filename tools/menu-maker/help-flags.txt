@@ -4932,6 +4932,7 @@ wifiphisher -h ;
 wifiping ;
 wifi-pumpkin ;
 wifiscanmap -h ;
+wifit3 -h ;
 wifitap ;
 wifite ;
 wig -h ;
